@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/DELL/Desktop/mlops/MLFLOW-Tutorial/mlruns/335798408941141234/models/m-65bcdb38dc2a42bc9aba3b18bc597fbc/artifacts
+creation_timestamp: 1755419713007
+experiment_id: '335798408941141234'
+last_updated_timestamp: 1755419748017
+model_id: m-65bcdb38dc2a42bc9aba3b18bc597fbc
+model_type: null
+name: random_forest
+source_run_id: 70a0c5ff0f324774be95bb8c281332de
+status: 2
+status_message: null

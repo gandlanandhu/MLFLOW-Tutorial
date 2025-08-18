@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/DELL/Desktop/mlops/MLFLOW-Tutorial/mlruns/335798408941141234/models/m-5f79e91497aa4fa5880c8c1e4917bc35/artifacts
+creation_timestamp: 1755490316114
+experiment_id: '335798408941141234'
+last_updated_timestamp: 1755490338265
+model_id: m-5f79e91497aa4fa5880c8c1e4917bc35
+model_type: null
+name: model
+source_run_id: 38809244749f46fda9c31087a83f2dca
+status: 2
+status_message: null

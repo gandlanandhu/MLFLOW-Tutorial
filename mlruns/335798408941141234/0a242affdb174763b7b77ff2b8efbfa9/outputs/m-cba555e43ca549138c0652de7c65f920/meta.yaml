@@ -1,0 +1,6 @@
+destination_id: m-cba555e43ca549138c0652de7c65f920
+destination_type: MODEL_OUTPUT
+source_id: m-cba555e43ca549138c0652de7c65f920
+source_type: RUN_OUTPUT
+step: 0
+tags: {}

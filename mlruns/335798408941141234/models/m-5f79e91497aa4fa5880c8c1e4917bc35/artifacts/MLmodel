@@ -1,0 +1,28 @@
+artifact_path: file:///C:/Users/DELL/Desktop/mlops/MLFLOW-Tutorial/mlruns/335798408941141234/models/m-5f79e91497aa4fa5880c8c1e4917bc35/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.3
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.1
+is_signature_from_type_hint: false
+mlflow_version: 3.2.0
+model_id: m-5f79e91497aa4fa5880c8c1e4917bc35
+model_size_bytes: 28454
+model_uuid: m-5f79e91497aa4fa5880c8c1e4917bc35
+prompts: null
+run_id: 38809244749f46fda9c31087a83f2dca
+signature:
+  inputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float64", "shape": [-1, 13]}}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2025-08-18 04:11:56.355972'

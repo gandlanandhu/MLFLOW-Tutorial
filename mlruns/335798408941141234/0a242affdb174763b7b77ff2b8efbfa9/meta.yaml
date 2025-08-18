@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/DELL/Desktop/mlops/MLFLOW-Tutorial/mlruns/335798408941141234/0a242affdb174763b7b77ff2b8efbfa9/artifacts
+end_time: 1755420940400
+entry_point_name: ''
+experiment_id: '335798408941141234'
+lifecycle_stage: active
+run_id: 0a242affdb174763b7b77ff2b8efbfa9
+run_name: welcoming-stag-376
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755420927937
+status: 3
+tags: []
+user_id: DELL

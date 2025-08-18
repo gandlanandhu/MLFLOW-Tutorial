@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/DELL/Desktop/mlops/MLFLOW-Tutorial/mlruns/335798408941141234/38809244749f46fda9c31087a83f2dca/artifacts
+end_time: 1755490345526
+entry_point_name: ''
+experiment_id: '335798408941141234'
+lifecycle_stage: active
+run_id: 38809244749f46fda9c31087a83f2dca
+run_name: upbeat-trout-232
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755490315291
+status: 3
+tags: []
+user_id: DELL
